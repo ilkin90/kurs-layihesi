@@ -1,0 +1,5 @@
+# gizli melumatlar
+.env
+
+# lazimsiz fayllar
+node_modules/
